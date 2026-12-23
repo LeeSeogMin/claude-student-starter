@@ -36,15 +36,15 @@
 내 컴퓨터에서만 규칙을 바꾸고 싶으면 `.claude/settings.local.json`을 만든다. 이 파일은 GitHub에 올라가지 않는다(`.gitignore`).
 
 **Codex (`.codex/config.toml`)**
-- `approval_policy = "on-request"` — 필요할 때 학생에게 묻는다.
-- `sandbox_mode = "workspace-write"` — 과제 폴더 안에서만 파일을 쓴다.
+- `approval_policy = "on-request"` — 필요할 때 사용자에게 묻는다.
+- `sandbox_mode = "workspace-write"` — 프로젝트 폴더 안에서만 파일을 쓴다.
 
 **Copilot (`.vscode/settings.json`)** — `AGENTS.md`와 스킬을 읽는 설정을 켜 두었다. 명령 자동 허용은 넣지 않았으므로 실행할 때마다 묻는다.
 
 ## 이 템플릿에 넣은 스킬
 | 스킬 | 부르는 법 | 하는 일 |
 |------|----------|---------|
-| assignment-check | `/assignment-check` | 제출 전 요구사항·출처·개인정보·AI 사용 기록을 표로 점검 (파일은 안 고침) |
+| final-check | `/final-check` | 제출하거나 공유하기 전에 요구사항·출처·개인정보·AI 사용 기록을 표로 점검 (파일은 안 고침) |
 | explain-code | `/explain-code` | 코드·개념을 한 문장 요약 → 줄 설명 → 실제 값 따라가기 → 확인 질문 순서로 설명 |
 
 **내 스킬 만들기**: `.agents/skills/내스킬/SKILL.md`를 만들고 아래처럼 쓴 뒤, 같은 폴더를 `.claude/skills/`에도 복사한다.
